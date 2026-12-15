@@ -1,3 +1,23 @@
+# Byte-compiled / cache
 __pycache__/
+*.py[cod]
+.pytest_cache/
 .ipynb_checkpoints/
-*.csv
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore ad-hoc CSV dumps at root, but keep versioned sample datasets in data/
+/*.csv
+!data/*.csv
