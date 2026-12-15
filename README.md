@@ -44,11 +44,11 @@ flowchart LR
 
 | Etapa DMAIC | Módulo no App & Motor Python | Métodos Estatísticos Implementados | Decisão Operacional Gerada |
 |---|---|---|---|
-| **Define** | Matriz SIPOC & CTQ | Desdobramento de entradas críticas ($X$) e limites de especificação (`LIE` / `LSE`). | Alinhamento de escopo entre operação, qualidade e sistemas. |
-| **Measure** | `calculate_gage_rr()` & `calculate_capability()` | **Gage R&R Cruzado via ANOVA** (`%GRR`, repetibilidade, reprodutibilidade, `ndc` padrão AIAG) + **$C_p, C_{pk}, P_p, P_{pk}$**, **PPM** e **Nível Sigma** (+ upload de CSV próprio). | Comprova se o sistema de medição é confiável antes de diagnosticar a máquina/processo. |
-| **Analyze** | `compare_groups_hypothesis()` | Estratificação **Pareto 80/20**, normalidade (**Shapiro-Wilk**), homocedasticidade (**Levene**) e seleção automática entre **ANOVA One-Way** e **Kruskal-Wallis** ($\alpha = 5\%$, tamanho de efeito $\eta^2$). | Separa ruído aleatório (*causa comum*) de diferenças reais entre turnos, lotes ou linhas. |
-| **Improve** | `analyze_doe_2k()` | **Experimento Fatorial $2^2$** com réplicas, teste $t$ dos efeitos padronizados ($A$, $B$ e interação $A \times B$), equação codificada $\hat{Y} = f(X_1, X_2)$ e **Superfície de Contorno 2D**. | Define o *set-point* ótimo baseado em evidência matemática em vez de tentativa e erro. |
-| **Control** | `calculate_imr_chart()` | **Cartas de Valores Individuais e Amplitude Móvel ($I\text{-}MR$)** com constantes de Shewhart ($d_2 = 1,128$; $D_4 = 3,267$), regras de alerta e exportação de relatório `.csv`. | Detecta causas especiais em tempo hábil e sustenta o padrão pós-POP. |
+| **Define & COPQ** | Matriz SIPOC + `calculate_copq_savings()` | Desdobramento CTQ (`LIE` / `LSE`) e tradução de redução de PPM em **Hard Savings (R\$/ano), COPQ, ROI e Payback**. | Conecta metas estatísticas diretamente ao retorno financeiro do negócio. |
+| **Measure** | `calculate_gage_rr()` & `calculate_capability()` | **Gage R&R Cruzado via ANOVA** (`%GRR`, repetibilidade, reprodutibilidade, `ndc` padrão AIAG) + **$C_p, C_{pk}, P_p, P_{pk}$**, **PPM** e **Nível Sigma** (+ upload de CSV próprio com **auto-escala inteligente**). | Comprova se o sistema de medição é confiável antes de diagnosticar o processo. |
+| **Analyze** | `compare_groups_hypothesis()` & `fit_multiple_regression()` | **Pareto 80/20**, **Shapiro-Wilk**, **Levene**, **ANOVA / Kruskal-Wallis** ($\alpha = 5\%$, $\eta^2$) e **Regressão Linear Múltipla OLS** ($R^2$, $R^2_{\text{aj.}}$, **VIF** de multicolinearidade e diagnóstico de resíduos). | Separa ruído aleatório de diferenças reais e quantifica a equação $Y = f(X)$. |
+| **Improve** | `analyze_doe_2k()` & `predict_doe_response()` | **Experimento Fatorial $2^2$** com matriz editável na tela, teste $t$ dos efeitos padronizados ($A$, $B$ e $A \times B$), **Simulador de Set-Point em tempo real** e **Superfície de Contorno 2D**. | Permite simular e cravar o *set-point* ótimo antes de alterar o processo real. |
+| **Control** | `calculate_staged_imr_chart()` & `calculate_xbar_r_chart()` | **Carta $I\text{-}MR$ por Fases (*Staged*, padrão Minitab)**, **Carta $\bar{X}\text{-}R$ por subgrupos ($n = 2..8$)**, **4 Regras de Nelson / Western Electric** e exportação de relatório `.csv`. | Evidencia o estreitamento das bandas $\pm 3\sigma$ e detecta causas especiais precocemente. |
 
 ---
 
@@ -56,7 +56,9 @@ flowchart LR
 
 ```text
 blackbelt/
-├── app_blackbelt.py                  # Aplicação web interativa completa em Streamlit (6 seções)
+├── .streamlit/
+│   └── config.toml                   # Tema visual corporativo unificado (Dark Navy & Cyan)
+├── app_blackbelt.py                  # Aplicação web interativa completa em Streamlit (6 módulos)
 ├── requirements.txt                  # Dependências do ambiente Python
 ├── LICENSE                           # Licença MIT
 ├── assets/
@@ -68,9 +70,9 @@ blackbelt/
 │   └── segundo_cerebro_quality40.md  # Base de estudo Master Black Belt & Quality 4.0 (Gemini Notebook)
 ├── src/
 │   ├── __init__.py
-│   └── six_sigma_stats.py            # Motor estatístico modular (Capabilidade, MSA, ANOVA, DoE, CEP)
+│   └── six_sigma_stats.py            # Motor estatístico (COPQ, MSA, Capabilidade, ANOVA, OLS, DoE, CEP)
 └── tests/
-    └── test_six_sigma_stats.py       # Testes unitários automatizados de validação matemática
+    └── test_six_sigma_stats.py       # Testes unitários + testes E2E de interface (Streamlit AppTest)
 ```
 
 ---
