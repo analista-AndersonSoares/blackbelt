@@ -1,0 +1,81 @@
+lote_id,ordem,fase_dmaic,turno,temperatura_c,vazao_lh,umidade_pct,causa_perda
+LOT-001,1,1. Baseline (Antes),Turno A,177.3,280.6,3.162,Oscilação de vazão na alimentação
+LOT-002,2,1. Baseline (Antes),Turno B,179.2,302.3,3.064,Set-point térmico sem padrão entre turnos
+LOT-003,3,1. Baseline (Antes),Turno C,170.5,306.5,4.398,Oscilação de vazão na alimentação
+LOT-004,4,1. Baseline (Antes),Turno A,179.7,296.7,3.344,Oscilação de vazão na alimentação
+LOT-005,5,1. Baseline (Antes),Turno B,177.9,282.5,3.784,Set-point térmico sem padrão entre turnos
+LOT-006,6,1. Baseline (Antes),Turno C,167.2,314.1,4.675,Oscilação de vazão na alimentação
+LOT-007,7,1. Baseline (Antes),Turno A,174.1,290.1,3.218,Tempo de purga / limpeza não padronizado
+LOT-008,8,1. Baseline (Antes),Turno B,181.4,295.4,3.512,Oscilação de vazão na alimentação
+LOT-009,9,1. Baseline (Antes),Turno C,169.1,321.8,4.812,Set-point térmico sem padrão entre turnos
+LOT-010,10,1. Baseline (Antes),Turno A,178.5,287.2,3.401,Variação de umidade da emulsão de entrada
+LOT-011,11,1. Baseline (Antes),Turno B,173.8,301.9,3.905,Oscilação de vazão na alimentação
+LOT-012,12,1. Baseline (Antes),Turno C,171.3,312.4,4.289,Set-point térmico sem padrão entre turnos
+LOT-013,13,1. Baseline (Antes),Turno A,180.9,279.4,2.885,Oscilação de vazão na alimentação
+LOT-014,14,1. Baseline (Antes),Turno B,175.6,294.0,3.688,Tempo de purga / limpeza não padronizado
+LOT-015,15,1. Baseline (Antes),Turno C,166.8,325.0,4.915,Oscilação de vazão na alimentação
+LOT-016,16,1. Baseline (Antes),Turno A,176.4,291.5,3.492,Set-point térmico sem padrão entre turnos
+LOT-017,17,1. Baseline (Antes),Turno B,178.1,288.7,3.551,Oscilação de vazão na alimentação
+LOT-018,18,1. Baseline (Antes),Turno C,172.0,308.2,4.412,Set-point térmico sem padrão entre turnos
+LOT-019,19,1. Baseline (Antes),Turno A,182.1,283.0,2.742,Atraso de ajuste pós-análise laboratorial
+LOT-020,20,1. Baseline (Antes),Turno B,174.9,299.8,3.821,Oscilação de vazão na alimentação
+LOT-021,21,1. Baseline (Antes),Turno C,168.4,318.6,4.638,Set-point térmico sem padrão entre turnos
+LOT-022,22,1. Baseline (Antes),Turno A,177.0,293.1,3.418,Oscilação de vazão na alimentação
+LOT-023,23,1. Baseline (Antes),Turno B,176.2,289.4,3.619,Tempo de purga / limpeza não padronizado
+LOT-024,24,1. Baseline (Antes),Turno C,170.1,311.7,4.365,Oscilação de vazão na alimentação
+LOT-025,25,1. Baseline (Antes),Turno A,179.3,285.9,3.274,Variação de umidade da emulsão de entrada
+LOT-026,26,1. Baseline (Antes),Turno B,175.1,297.5,3.742,Set-point térmico sem padrão entre turnos
+LOT-027,27,1. Baseline (Antes),Turno C,167.9,319.9,4.724,Oscilação de vazão na alimentação
+LOT-028,28,1. Baseline (Antes),Turno A,178.0,290.2,3.389,Oscilação de vazão na alimentação
+LOT-029,29,1. Baseline (Antes),Turno B,180.2,286.1,3.445,Set-point térmico sem padrão entre turnos
+LOT-030,30,1. Baseline (Antes),Turno C,171.6,307.4,4.241,Tempo de purga / limpeza não padronizado
+LOT-031,31,1. Baseline (Antes),Turno A,175.8,295.0,3.562,Oscilação de vazão na alimentação
+LOT-032,32,1. Baseline (Antes),Turno B,177.4,291.8,3.604,Set-point térmico sem padrão entre turnos
+LOT-033,33,1. Baseline (Antes),Turno C,169.5,315.3,4.519,Oscilação de vazão na alimentação
+LOT-034,34,1. Baseline (Antes),Turno A,181.0,281.7,2.964,Atraso de ajuste pós-análise laboratorial
+LOT-035,35,1. Baseline (Antes),Turno B,176.7,296.2,3.695,Oscilação de vazão na alimentação
+LOT-036,36,1. Baseline (Antes),Turno C,168.7,316.8,4.588,Set-point térmico sem padrão entre turnos
+LOT-037,37,1. Baseline (Antes),Turno A,177.9,289.0,3.356,Oscilação de vazão na alimentação
+LOT-038,38,1. Baseline (Antes),Turno B,178.6,290.5,3.528,Variação de umidade da emulsão de entrada
+LOT-039,39,1. Baseline (Antes),Turno C,170.8,309.6,4.312,Set-point térmico sem padrão entre turnos
+LOT-040,40,1. Baseline (Antes),Turno A,176.9,292.4,3.447,Tempo de purga / limpeza não padronizado
+LOT-041,41,2. Pós-DMAIC (Controlado),Turno B,186.2,267.4,3.489,Operação estabilizada
+LOT-042,42,2. Pós-DMAIC (Controlado),Turno C,185.4,270.1,3.541,Operação estabilizada
+LOT-043,43,2. Pós-DMAIC (Controlado),Turno A,186.8,266.2,3.452,Operação estabilizada
+LOT-044,44,2. Pós-DMAIC (Controlado),Turno B,185.9,268.9,3.512,Operação estabilizada
+LOT-045,45,2. Pós-DMAIC (Controlado),Turno C,184.7,271.5,3.598,Operação estabilizada
+LOT-046,46,2. Pós-DMAIC (Controlado),Turno A,187.1,265.0,3.418,Operação estabilizada
+LOT-047,47,2. Pós-DMAIC (Controlado),Turno B,186.0,267.8,3.495,Operação estabilizada
+LOT-048,48,2. Pós-DMAIC (Controlado),Turno C,185.6,269.4,3.534,Operação estabilizada
+LOT-049,49,2. Pós-DMAIC (Controlado),Turno A,186.5,266.9,3.471,Operação estabilizada
+LOT-050,50,2. Pós-DMAIC (Controlado),Turno B,187.4,264.8,3.394,Operação estabilizada
+LOT-051,51,2. Pós-DMAIC (Controlado),Turno C,185.1,270.8,3.576,Operação estabilizada
+LOT-052,52,2. Pós-DMAIC (Controlado),Turno A,186.3,268.1,3.504,Operação estabilizada
+LOT-053,53,2. Pós-DMAIC (Controlado),Turno B,185.8,269.0,3.522,Operação estabilizada
+LOT-054,54,2. Pós-DMAIC (Controlado),Turno C,186.7,267.2,3.463,Operação estabilizada
+LOT-055,55,2. Pós-DMAIC (Controlado),Turno A,184.9,272.1,3.615,Operação estabilizada
+LOT-056,56,2. Pós-DMAIC (Controlado),Turno B,186.4,266.5,3.478,Operação estabilizada
+LOT-057,57,2. Pós-DMAIC (Controlado),Turno C,185.7,268.6,3.519,Operação estabilizada
+LOT-058,58,2. Pós-DMAIC (Controlado),Turno A,187.0,265.7,3.436,Operação estabilizada
+LOT-059,59,2. Pós-DMAIC (Controlado),Turno B,186.1,267.9,3.498,Operação estabilizada
+LOT-060,60,2. Pós-DMAIC (Controlado),Turno C,185.3,269.8,3.552,Operação estabilizada
+LOT-061,61,2. Pós-DMAIC (Controlado),Turno A,186.6,267.0,3.469,Operação estabilizada
+LOT-062,62,2. Pós-DMAIC (Controlado),Turno B,185.5,268.4,3.527,Operação estabilizada
+LOT-063,63,2. Pós-DMAIC (Controlado),Turno C,186.9,266.1,3.448,Operação estabilizada
+LOT-064,64,2. Pós-DMAIC (Controlado),Turno A,185.9,268.2,3.508,Operação estabilizada
+LOT-065,65,2. Pós-DMAIC (Controlado),Turno B,187.2,265.3,3.421,Operação estabilizada
+LOT-066,66,2. Pós-DMAIC (Controlado),Turno C,185.2,270.4,3.568,Operação estabilizada
+LOT-067,67,2. Pós-DMAIC (Controlado),Turno A,186.1,267.6,3.491,Operação estabilizada
+LOT-068,68,2. Pós-DMAIC (Controlado),Turno B,186.4,267.1,3.482,Operação estabilizada
+LOT-069,69,2. Pós-DMAIC (Controlado),Turno C,185.8,269.2,3.529,Operação estabilizada
+LOT-070,70,2. Pós-DMAIC (Controlado),Turno A,186.7,266.8,3.461,Operação estabilizada
+LOT-071,71,2. Pós-DMAIC (Controlado),Turno B,185.0,271.2,3.589,Operação estabilizada
+LOT-072,72,2. Pós-DMAIC (Controlado),Turno C,186.3,267.5,3.487,Operação estabilizada
+LOT-073,73,2. Pós-DMAIC (Controlado),Turno A,186.9,265.9,3.442,Operação estabilizada
+LOT-074,74,2. Pós-DMAIC (Controlado),Turno B,185.7,268.7,3.516,Operação estabilizada
+LOT-075,75,2. Pós-DMAIC (Controlado),Turno C,186.2,267.7,3.494,Operação estabilizada
+LOT-076,76,2. Pós-DMAIC (Controlado),Turno A,185.6,269.5,3.538,Operação estabilizada
+LOT-077,77,2. Pós-DMAIC (Controlado),Turno B,186.8,266.4,3.457,Operação estabilizada
+LOT-078,78,2. Pós-DMAIC (Controlado),Turno C,186.0,268.0,3.501,Operação estabilizada
+LOT-079,79,2. Pós-DMAIC (Controlado),Turno A,186.5,267.3,3.476,Operação estabilizada
+LOT-080,80,2. Pós-DMAIC (Controlado),Turno B,185.9,268.5,3.511,Operação estabilizada
